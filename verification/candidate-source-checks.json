@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "base_repository_commit": "37be516011db4e5d01b2a67bfc55f95a1e500a90",
+  "base_repository_commit": "47f920782fdb99c149ed998b23059c63609e3d1d",
   "kernel": {
     "repository": "bijoyv9/android_kernel_realme_sm8250",
     "commit": "12a4f30d3027b12ce27dec8c72b56b2a570e0812"
@@ -12,7 +12,7 @@
   "jack": {
     "repository": "JackA1ltman/NonGKI_Kernel_Build_2nd",
     "branch": "mainline",
-    "commit": "ec069a4e34f992d602a6b40d2e211df2516e2865"
+    "commit": "3bffd48aac83d280856740ca07f0cf972f78d12d"
   },
   "inputs": [
     {
@@ -21,12 +21,12 @@
     },
     {
       "path": "susfs_patch_to_4.19.patch",
-      "sha256": "e3ac1fc772a1bac7e4385850e90826a41e3fd4cf16fc1868fe834eb396d3194a"
+      "sha256": "2b8993e6d3f57e0ae608eea7ef4bfe41af59abf744d0fa69eaaec31318108f57"
     }
   ],
   "patch": {
     "path": "patches/entropy-1.7-susfs-2.4.0-jack.patch",
-    "sha256": "289e2c18ccd3bd88f411907649c58814583e9c36ea84e171ff52f4cf04bb68c6",
+    "sha256": "6763458ef35290ff2f73aa2d0ddd2ad3edf1fdb8f0506f6782cf690f391c30f0",
     "files": 27
   },
   "adapter_hashes": {
@@ -35,12 +35,12 @@
     "compat/entropy-1.7-rejections.json": "69a4093918d88f5782abb29af7b9433dd0aaf3f94545b52491b3c8bbedd66d3c",
     "scripts/sync_jack.py": "546d7d11827a1cc667b07a3991201e2b80eeaabd8dd95c5f0e8fc22b3e9a9c31",
     "scripts/publish_candidate.py": "1885c87ea9d444ccfb3cc05a1a860e0d6c0e95ec3f17b9262a0704af6288bd0f",
-    "susfs_inline_hook_patches.sh": "bd09188adc91c3bc034023e183338287ac8f5827a6b9ca668270c3fb01f06a6d"
+    "susfs_inline_hook_patches.sh": "9e98199e8f81c242aa176fb80e2cac1da19414d2acf7727b0091f9e4bbc1c5ed"
   },
   "core_source_sha256": {
-    "fs/susfs.c": "82ad5cb17e878377a98f983e0a4f1a3c8d14bc0bdd2fdfa37d774e53ec70e610",
+    "fs/susfs.c": "3bf6d4b1ea8d5ccc3bc5dabd39136cb3bf6424ffdd0d2b74693457ca929ff51d",
     "include/linux/susfs.h": "763a502a37c3ffa3807ba2cab46af31807b8bd87cccb86d12e552d0532a96573",
-    "include/linux/susfs_def.h": "ae28964527e6fb64ca63e2a98f96acbdb8fd4bbd1350ded71ea6d491f7375158"
+    "include/linux/susfs_def.h": "d9b8f4e9e270a3ab6e7996c2d4fe6ef5c2cea27ecdb8cc88cf4d8bd56670b1d5"
   },
   "changed_files": [
     "block/ioprio.c",
@@ -71,7 +71,7 @@
     "security/selinux/avc.c",
     "security/selinux/hooks.c"
   ],
-  "branch": "candidate/jack-ec069a4e34f9-e45ab4172f",
+  "branch": "candidate/jack-3bffd48aac83-a3843efec7",
   "checks": {
     "clean_apply_check": true,
     "clean_apply": true,
