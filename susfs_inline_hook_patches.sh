@@ -4,7 +4,7 @@
 set -euo pipefail
 
 readonly PATCH_FILE='entropy-1.7-susfs-2.4.0-jack.patch'
-readonly PATCH_SHA256='289e2c18ccd3bd88f411907649c58814583e9c36ea84e171ff52f4cf04bb68c6'
+readonly PATCH_SHA256='6763458ef35290ff2f73aa2d0ddd2ad3edf1fdb8f0506f6782cf690f391c30f0'
 readonly TESTED_BASE='12a4f30d3027b12ce27dec8c72b56b2a570e0812'
 
 usage() {
