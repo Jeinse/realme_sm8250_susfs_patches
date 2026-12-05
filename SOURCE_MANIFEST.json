@@ -7,7 +7,7 @@
   "jack": {
     "repository": "JackA1ltman/NonGKI_Kernel_Build_2nd",
     "branch": "mainline",
-    "commit": "ec069a4e34f992d602a6b40d2e211df2516e2865"
+    "commit": "5e6dc1130b461c7e0245c69f9a06d8b30e820af4"
   },
   "bakasu_check": {
     "repository": "Baka-SU/BakaSU",
@@ -20,12 +20,12 @@
     },
     {
       "path": "susfs_patch_to_4.19.patch",
-      "sha256": "e3ac1fc772a1bac7e4385850e90826a41e3fd4cf16fc1868fe834eb396d3194a"
+      "sha256": "0b0b1f5ce1b4a9ea2fb801e619a13ebc4097f1d42deed7205376b74040bc47fd"
     }
   ],
   "output": {
     "path": "patches/entropy-1.7-susfs-2.4.0-jack.patch",
-    "sha256": "289e2c18ccd3bd88f411907649c58814583e9c36ea84e171ff52f4cf04bb68c6",
+    "sha256": "7006bed2d353da24d5d8ca0a8f23de397c1982cce1134a9ccb56fc9c20ae1f13",
     "files": 27
   },
   "verification": {
@@ -44,7 +44,7 @@
   },
   "entrypoint": {
     "path": "susfs_inline_hook_patches.sh",
-    "sha256": "9e98199e8f81c242aa176fb80e2cac1da19414d2acf7727b0091f9e4bbc1c5ed",
+    "sha256": "dc0917c5beec49bdcb546ed342e358d4ad5aed2215d7a4fce724fe2b529914fc",
     "kind": "verified merged-patch applicator"
   },
   "manual_validation": {
